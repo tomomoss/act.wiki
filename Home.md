@@ -100,7 +100,5 @@ echo 1.23
 echo 'Hello world.'
 
 # 順に出力します。
-echo 4
-echo 5.67
-echo 'abc'
+echo 4 5.67 'abc'
 ```
